@@ -1,26 +1,37 @@
 class Solution {
-    public int isSubset(int[] nums, int sum, int n) {
-        if (n == 0) {
-            return sum == 0 ? 1 : 0;
-        }
-
-        if (sum - nums[n - 1] < 0) {
-            return isSubset(nums, sum, n - 1);
-        } else {
-            return isSubset(nums, sum, n - 1) + isSubset(nums, sum - nums[n - 1], n - 1);
-        }
-    }
-
     public int findTargetSumWays(int[] nums, int target) {
-        int totalSum = 0;
         int n = nums.length;
-        for (int i = 0; i < n; i++) {
-            totalSum += nums[i];
+        int totalSum = 0;
+        for(int i=0; i<n; i++){
+            totalSum+=nums[i];
+        }
+        if(totalSum < Math.abs(target)) return 0;
+        int sum = (totalSum - target);
+        if(sum%2!=0) return 0;
+        sum = sum/2;
+        int t[][] = new int[n+1][sum+1];
+
+        for(int i=0; i<n+1; i++){
+            for(int j=0; j<sum+1; j++){
+                if(i==0) {
+                    t[i][j] = 0;
+                } 
+                if(j==0){
+                    t[i][j] = 1;
+                }
+            }
         }
 
-        if ((totalSum - target) % 2 != 0)
-            return 0;
+        for(int i=1; i<n+1; i++){
+            for(int j=0; j<sum+1; j++){
+                if(nums[i-1]<=j){
+                    t[i][j] = t[i-1][j] + t[i-1][j-nums[i-1]];
+                } else {
+                    t[i][j] = t[i-1][j];
+                }
+            }
+        }
 
-        return isSubset(nums, (totalSum - target) / 2, n);
+        return t[n][sum];
     }
 }
