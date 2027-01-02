@@ -116,6 +116,7 @@ This repository is primarily for my own learning, but if you spot any mistakes, 
 | [0416-partition-equal-subset-sum](https://github.com/nivijha/dsa-learning/tree/master/0416-partition-equal-subset-sum) |
 | [0435-non-overlapping-intervals](https://github.com/nivijha/dsa-learning/tree/master/0435-non-overlapping-intervals) |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/nivijha/dsa-learning/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
+| [0474-ones-and-zeroes](https://github.com/nivijha/dsa-learning/tree/master/0474-ones-and-zeroes) |
 | [0494-target-sum](https://github.com/nivijha/dsa-learning/tree/master/0494-target-sum) |
 | [0518-coin-change-ii](https://github.com/nivijha/dsa-learning/tree/master/0518-coin-change-ii) |
 | [0718-maximum-length-of-repeated-subarray](https://github.com/nivijha/dsa-learning/tree/master/0718-maximum-length-of-repeated-subarray) |
@@ -159,6 +160,7 @@ This repository is primarily for my own learning, but if you spot any mistakes, 
 | [0392-is-subsequence](https://github.com/nivijha/dsa-learning/tree/master/0392-is-subsequence) |
 | [0416-partition-equal-subset-sum](https://github.com/nivijha/dsa-learning/tree/master/0416-partition-equal-subset-sum) |
 | [0435-non-overlapping-intervals](https://github.com/nivijha/dsa-learning/tree/master/0435-non-overlapping-intervals) |
+| [0474-ones-and-zeroes](https://github.com/nivijha/dsa-learning/tree/master/0474-ones-and-zeroes) |
 | [0494-target-sum](https://github.com/nivijha/dsa-learning/tree/master/0494-target-sum) |
 | [0518-coin-change-ii](https://github.com/nivijha/dsa-learning/tree/master/0518-coin-change-ii) |
 | [0583-delete-operation-for-two-strings](https://github.com/nivijha/dsa-learning/tree/master/0583-delete-operation-for-two-strings) |
@@ -275,6 +277,7 @@ This repository is primarily for my own learning, but if you spot any mistakes, 
 | [0132-palindrome-partitioning-ii](https://github.com/nivijha/dsa-learning/tree/master/0132-palindrome-partitioning-ii) |
 | [0151-reverse-words-in-a-string](https://github.com/nivijha/dsa-learning/tree/master/0151-reverse-words-in-a-string) |
 | [0392-is-subsequence](https://github.com/nivijha/dsa-learning/tree/master/0392-is-subsequence) |
+| [0474-ones-and-zeroes](https://github.com/nivijha/dsa-learning/tree/master/0474-ones-and-zeroes) |
 | [0583-delete-operation-for-two-strings](https://github.com/nivijha/dsa-learning/tree/master/0583-delete-operation-for-two-strings) |
 | [1092-shortest-common-supersequence](https://github.com/nivijha/dsa-learning/tree/master/1092-shortest-common-supersequence) |
 | [1106-parsing-a-boolean-expression](https://github.com/nivijha/dsa-learning/tree/master/1106-parsing-a-boolean-expression) |
@@ -290,6 +293,7 @@ This repository is primarily for my own learning, but if you spot any mistakes, 
 | ------- |
 | [0322-coin-change](https://github.com/nivijha/dsa-learning/tree/master/0322-coin-change) |
 | [0416-partition-equal-subset-sum](https://github.com/nivijha/dsa-learning/tree/master/0416-partition-equal-subset-sum) |
+| [0474-ones-and-zeroes](https://github.com/nivijha/dsa-learning/tree/master/0474-ones-and-zeroes) |
 | [0494-target-sum](https://github.com/nivijha/dsa-learning/tree/master/0494-target-sum) |
 | [0518-coin-change-ii](https://github.com/nivijha/dsa-learning/tree/master/0518-coin-change-ii) |
 ## Complete Knapsack
@@ -354,6 +358,7 @@ This repository is primarily for my own learning, but if you spot any mistakes, 
 |  |
 | ------- |
 | [0416-partition-equal-subset-sum](https://github.com/nivijha/dsa-learning/tree/master/0416-partition-equal-subset-sum) |
+| [0474-ones-and-zeroes](https://github.com/nivijha/dsa-learning/tree/master/0474-ones-and-zeroes) |
 | [0494-target-sum](https://github.com/nivijha/dsa-learning/tree/master/0494-target-sum) |
 ## Meet in the Middle
 |  |
